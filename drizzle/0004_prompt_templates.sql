@@ -1,0 +1,7 @@
+CREATE TABLE templates (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  name TEXT NOT NULL,
+  category TEXT NOT NULL DEFAULT '自定义',
+  body TEXT NOT NULL,
+  created_at INTEGER NOT NULL
+);

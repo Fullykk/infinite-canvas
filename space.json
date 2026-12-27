@@ -1,0 +1,8 @@
+{
+  "description": "一个类似即梦的无限画布创作软件，用户可以在画布上拖拽缩放、创建文本图片视频节点、用连线引用素材、通过节点生成器创作，并管理资产和导出结果。",
+  "entry": "client/dist/index.html",
+  "name": "无限画布项目",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "wu-xian-hua-bu-xiang-mu"
+}
